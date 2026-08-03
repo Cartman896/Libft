@@ -1,0 +1,2 @@
+# Libft
+Moya rabota 
